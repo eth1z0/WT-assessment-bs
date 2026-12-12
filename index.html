@@ -1,0 +1,182 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Student Registration Portal</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+</head>
+
+<body>
+
+    <div class="background-glow glow-one"></div>
+    <div class="background-glow glow-two"></div>
+
+    <main class="page-wrapper">
+
+        <header class="topbar">
+            <div class="brand">
+                <div class="brand-icon">R</div>
+                <span>REGISTRY<span class="brand-dot">.</span></span>
+            </div>
+
+            <div class="top-label">
+                STUDENT PORTAL
+            </div>
+        </header>
+
+        <section class="registration-layout">
+
+            <div class="intro-section">
+
+                <div class="eyebrow">
+                    <span class="status-dot"></span>
+                    ONLINE REGISTRATION
+                </div>
+
+                <h1>
+                    Your journey<br>
+                    starts <span>here.</span>
+                </h1>
+
+                <p class="intro-text">
+                    Take the first step towards something great.
+                    Complete the registration form to get started.
+                </p>
+
+                <div class="feature-list">
+
+                    <div class="feature">
+                        <span class="feature-icon">✦</span>
+                        <div>
+                            <strong>Simple registration</strong>
+                            <small>A quick and easy application process.</small>
+                        </div>
+                    </div>
+
+                    <div class="feature">
+                        <span class="feature-icon">✓</span>
+                        <div>
+                            <strong>Secure submission</strong>
+                            <small>Your information is processed safely.</small>
+                        </div>
+                    </div>
+
+                    <div class="feature">
+                        <span class="feature-icon">↗</span>
+                        <div>
+                            <strong>Get started instantly</strong>
+                            <small>Submit your details in just a few steps.</small>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="intro-footer">
+                    DESIGNED FOR THE NEXT GENERATION.
+                </div>
+
+            </div>
+
+            <div class="form-card">
+
+                <div class="form-heading">
+                    <div>
+                        <span class="section-label">APPLICATION FORM</span>
+                        <h2>Create your profile</h2>
+                        <p>Enter your details below to register.</p>
+                    </div>
+
+                    <div class="form-number">01</div>
+                </div>
+
+                <form action="submit.php" method="POST" id="regForm">
+
+                    <div class="input-group">
+                        <label for="name">Full Name <span>*</span></label>
+                        <input type="text" id="name" name="name"
+                        placeholder="Enter your full name">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="usn">University Seat Number <span>*</span></label>
+                        <input type="text" id="usn" name="usn"
+                        placeholder="e.g. 1AB23CS001">
+                    </div>
+
+                    <div class="input-row">
+
+                        <div class="input-group">
+                            <label for="email">Email Address <span>*</span></label>
+                            <input type="text" id="email" name="email"
+                            placeholder="you@example.com">
+                        </div>
+
+                        <div class="input-group">
+                            <label for="phone">Phone Number <span>*</span></label>
+                            <input type="text" id="phone" name="phone"
+                            placeholder="10-digit number">
+                        </div>
+
+                    </div>
+
+                    <div class="input-group">
+                        <label for="gender">Gender <span>*</span></label>
+
+                        <select id="gender" name="gender">
+                            <option value="">Select your gender</option>
+                            <option value="Male">Male</option>
+                            <option value="Female">Female</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="topic">Topic of Interest <span>*</span></label>
+                        <input type="text" id="topic" name="topic"
+                        placeholder="What are you interested in?">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="message">Message <span>*</span></label>
+
+                        <textarea id="message" name="message"
+                        placeholder="Tell us a little more about yourself..."></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">
+                        <span>Submit Registration</span>
+                        <span class="button-arrow">→</span>
+                    </button>
+
+                    <p class="form-note">
+                        By submitting, you confirm that the information
+                        provided is accurate.
+                    </p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+        <footer class="page-footer">
+            <span>© 2026 REGISTRY PORTAL</span>
+            <span>BUILT WITH PURPOSE <span class="footer-star">✦</span></span>
+        </footer>
+
+    </main>
+
+</body>
+</html>
